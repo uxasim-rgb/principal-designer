@@ -26,6 +26,8 @@ It sits in the Route band with `full-review`. The difference: `full-review` judg
 | The product is medical, financial, safety-critical or regulated | `high-stakes-domains` first, then the band the work belongs to |
 | Someone wants hands-on work in the codebase | The Make band: `state-gallery`, `stress-test`, `explore-directions`, `design-to-code`, `how-its-built`, `improvement-shift` |
 | The request is for an artifact | `design-docs`, `design-handoff`, `case-studies` or `prototyping` depending on the reader |
+| A PRD, spec or user stories; a vision, roadmap or OKRs; a competitive analysis or GTM plan | The Product band: `product-spec`, `roadmap-and-okrs` or `go-to-market` |
+| Designing a product from nothing | Foundations first (color, type, spacing; skip them if a design system exists), then only the components the screens need, then the screens, then the flows. Decide each foundation once and reuse it |
 
 ## Intake
 
@@ -51,6 +53,7 @@ Four questions, in order. The first one that produces a clear answer decides the
 | Design engineer | `design-engineering` → `design-systems` → `design-handoff` → `review-the-change` | `prototyping` to answer a question faster than a spec can |
 | Content designer | `content-design` → `global-and-inclusive` | `information-architecture` for labels, which are content decisions wearing structural clothes |
 | Design ops | `design-ops` → `design-critique` → `research-synthesis` | `prioritization` for intake triage |
+| Product manager or founder | `problem-framing` → `product-spec` → `roadmap-and-okrs` → `go-to-market` | `success-metrics` for targets; `experimentation-and-analytics` to test the riskiest bet |
 | Job hunting | `case-studies` → `stakeholder-communication` | `design-docs`, because a case study is a design doc with the tension left in |
 
 ## The bands, in order of work

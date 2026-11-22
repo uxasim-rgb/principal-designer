@@ -67,6 +67,14 @@ One time range and filter set for the whole dashboard, visible at the top. Show 
 
 Each chart gets a short text summary of what it shows ("Sign-ups rose 12% in March, mostly from mobile"), plus access to the data as a table or download. Interactive tooltips must be reachable by keyboard and announced to screen readers.
 
+## Operational or analytical: decide first
+
+- **Operational dashboards** are live and glanceable: everything that needs watching is visible at once and refreshes often.
+- **Analytical dashboards** go from overview to detail, refresh on a fixed schedule, and avoid constant movement, which reads as noise.
+- **Numbers people compare never sit on separate tabs.** Tabs are for content nobody compares side by side.
+- **Role-based views** only when roles really need different information.
+- **Labeled sample data** is acceptable on a first-run dashboard when showing beats describing.
+
 ## Evidence bar
 
 Every number on a chart comes from a named source and time range. Never invent sample data that could be mistaken for real; label demo data as demo.

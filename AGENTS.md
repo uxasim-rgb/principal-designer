@@ -41,6 +41,7 @@ Skills are grouped by the phase of work they belong to, not by the CSS property 
 | Build | `design-systems`, `design-handoff`, `design-engineering`, `prototyping` |
 | Validate | `review-the-change`, `design-critique`, `experimentation-and-analytics`, `launch-and-retirement` |
 | Practice | `design-docs`, `stakeholder-communication`, `design-ops`, `case-studies` |
+| Product | `product-spec`, `roadmap-and-okrs`, `go-to-market` |
 | Surfaces | `ai-and-agents`, `data-visualization`, `marketing-pages`, `native-platforms` |
 | Make | `state-gallery`, `stress-test`, `explore-directions`, `design-to-code`, `how-its-built`, `improvement-shift` |
 
@@ -161,6 +162,9 @@ Each rule lives in exactly one skill. Others point to it by name in backticks.
 | `deceptive-patterns` | Dark pattern recognition, equal choices, cancellation parity, honest persuasion, the legal direction |
 | `native-platforms` | iOS, Android and cross-platform conventions, native text scaling, VoiceOver and TalkBack labeling, platform updates |
 | `high-stakes-domains` | Boundaries for regulated and safety work, domain packs, concept labeling, critical information and money states |
+| `product-spec` | PRD versus spec, the problem gate, required sections, testable requirements, user stories and acceptance criteria, dependencies and assumptions, spec review severity |
+| `roadmap-and-okrs` | Vision and strategy as choices, the won't-do list, roadmap themes and confidence, audience views, OKR and key result format and cadence |
+| `go-to-market` | Competitive analysis, market framing, table stakes versus differentiators, positioning, readiness gate, stage-fit channels and motions |
 | `launch-and-retirement` | Release readiness, staged and reversible rollout, post-launch watching, migration of people's work, evidence-gated retirement |
 | `state-gallery` | The temporary states page: finding states in code, feeding them at the data boundary, the switcher, missing-state reporting |
 | `stress-test` | Hostile-condition axes, the stress page, ranking failures by who they hurt |
@@ -181,7 +185,7 @@ A user-invoked skill may invoke model-invoked skills but can never reach another
 
 ## Evals
 
-Skill collections fail quietly. A skill that never triggers looks identical to one that works until someone notices they have been getting generic answers for a month. With 48 skills the risk is not that one fails to fire: it is that two compete and the wrong one wins.
+Skill collections fail quietly. A skill that never triggers looks identical to one that works until someone notices they have been getting generic answers for a month. With 51 skills the risk is not that one fails to fire: it is that two compete and the wrong one wins.
 
 The suite lives in `evals/` and runs with `claude plugin eval .` from the repository root. Each case runs three times with the plugin loaded and three times without, reporting `WITH`, `W/OUT` and the difference `Δ`. A high `WITH` score with a `Δ` near zero means Claude would have answered as well without the plugin, which means the skill is not contributing.
 

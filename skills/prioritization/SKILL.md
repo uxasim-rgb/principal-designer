@@ -128,6 +128,14 @@ Never decline by silence, and never decline with "it's not a priority" alone: it
 
 Keep the declined list visible. A request that disappears comes back; one that is publicly ranked 23rd is understood.
 
+## Catch false precision
+
+- **Output more precise than input is a finding:** "RICE 847.5" from guessed reach and effort, or scores filled in after the decision to justify it.
+- **MoSCoW for fixed-deadline scope:** keep Musts at or under about 60% of capacity, and an empty Won't list is a finding. It ignores effort, so pair it with an estimate.
+- **Kano needs survey data.** Delighter labels assigned in a meeting are opinions; prioritizing delighters while basics are broken is a finding.
+- **Name which of time, scope and quality flexes** before work starts. Fixing all three is a plan to fail. Prefer a fixed time box with scope cut when it overruns.
+- **"Done" includes enablement:** analytics firing, support and sales briefed, release notes written.
+
 ## Evidence bar
 
 Every score carries its basis inline. A scoring sheet with bare numbers will be treated as analysis, and the numbers were guesses.

@@ -20,6 +20,7 @@ The governing idea: the happy path is the smallest part of a flow and the only p
 | Auditing an existing flow | **The coverage checklist** below: run it as an audit |
 | The flow is fine but people cannot find it | `information-architecture` |
 | The flow is one long form | `forms-and-input` |
+| A specific screen or flow: sign up, password reset, settings, onboarding, checkout, booking, account deletion, activity feed, support, 404 | [screen-recipes.md](screen-recipes.md) |
 | You need to design what each state looks like | `components-and-states` |
 | The problem spans channels and staff | `audience-and-journeys`: blueprint it |
 | The flow works for you and breaks for users | `usability-testing` with a forced-error task |

@@ -105,6 +105,14 @@ Visual reordering that does not match source order breaks keyboard navigation an
 
 Where the design requires a different visual order at some breakpoint, change the source order rather than reordering visually, or reconsider the design. `accessibility` owns the requirement; it is named here because layout is where it gets broken.
 
+## Space outside at least the space inside, and size by role
+
+- **The space around a component is at least the space inside it,** or neighbors visually merge into it.
+- **Fixed dimensions for interactive primitives** (buttons, inputs, icon buttons). **Fixed padding with growing height for content containers** (rows, cards, text blocks). Never give a content container a fixed height.
+- **Grid by content:** a column grid by default, a modular grid for uniform cards and catalogs, a manuscript grid for long reading, a hierarchical grid for editorial pages.
+- **Cards or a list:** cards for browsing many different items; a list or table for ranked results, comparison or finding a known item.
+- **Depth:** one elevation level per surface and one light direction per screen. If a card has a shadow, its buttons and icons do not.
+
 ## Evidence bar
 
 Spacing decisions are checkable against a scale. A value outside the scale is a finding, not a preference, and can be reported as one.

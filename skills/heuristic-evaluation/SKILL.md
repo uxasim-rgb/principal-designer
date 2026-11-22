@@ -85,6 +85,10 @@ To make a review comparable across rounds, hold constant: the heuristic set, the
 
 This produces a crude but real trend line, and it is substantially better than nothing for teams with no research budget. State clearly that it measures heuristic conformance, not user success: those diverge, and a team that forgets it will optimize toward the audit.
 
+## Resolve heuristic tension in favor of the main task
+
+Do not flag clutter and also recommend more help text or more options in the same report. When two heuristics pull against each other, settle it in favor of the primary task and say so. Weight flexibility and efficiency heavily for professional tools and lightly for one-time consumer flows.
+
 ## Evidence bar
 
 A heuristic finding is a hypothesis. Write it as one. "This is likely to cause users to miss the save action" is honest; "users cannot find save" claims an observation you did not make.

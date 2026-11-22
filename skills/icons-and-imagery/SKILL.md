@@ -121,6 +121,12 @@ Where avatars stack or overlap in a group, cap the visible count and show a rema
 
 `global-and-inclusive` owns name handling, which is where initial-generation breaks first.
 
+## One meaning per icon, and fill means state
+
+- **Outlined is the default; filled means selected or on** (favorite, bookmark, visible). Keep the outer shape identical across the pair, and never switch fill for decoration.
+- **One concept, one glyph,** everywhere in the product. Watch for meanings other products have taught: a heart can mean like, love or save, a star can mean favorite or rating. Pick one meaning and write it down.
+- **Library hygiene:** name icons `category/object/modifier`, add search tags, ship flattened single-layer components so swaps work, and color them through tokens.
+
 ## Evidence bar
 
 Icon recognition is testable in two minutes with someone unfamiliar with the product. A finding is "3 of 4 people could not name this icon", not "this icon is unclear to me".

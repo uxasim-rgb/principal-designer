@@ -8,7 +8,7 @@ when_to_use: Use when reviewing a whole screen, flow or feature across disciplin
 
 This skill reviews a surface as one system. It sits in the Route band with `field-guide`, and owns the severity ladder, the consolidation rules and the verdict that every other skill reports against.
 
-The governing idea: a strong interface is not twenty independent audits stapled together. Route to each domain, then resolve the conflicts and rank the whole.
+The governing idea: a strong interface is not twenty-two independent audits stapled together. Route to each domain, then resolve the conflicts and rank the whole.
 
 **Works with:** every domain skill owns its own rules and reports here · `review-the-change` owns change-scoped review and hands its findings to this ladder · `field-guide` decides what work to do rather than judging what exists · `design-critique` handles feedback to a person on unfinished work.
 
@@ -20,7 +20,7 @@ The governing idea: a strong interface is not twenty independent audits stapled 
 | Reviewing a diff, branch or PR | `review-the-change`: it hands findings back here |
 | Giving feedback on work in progress | `design-critique` |
 | Deciding what work to do next | `field-guide` |
-| You only need one domain checked | That skill directly. Routing to all twenty is waste |
+| You only need one domain checked | That skill directly. Routing to all twenty-two is waste |
 | You need the output format | [How to report](how-to-report.md) |
 
 ## 1. Establish the scope and the standard
@@ -59,8 +59,10 @@ Each domain skill owns its rules. This skill never restates or overrides them.
 | Manipulative patterns | `deceptive-patterns` |
 | iOS, Android and cross-platform apps | `native-platforms` |
 | Regulated or safety-critical products | `high-stakes-domains` |
+| A spec, PRD or user stories | `product-spec` |
+| A roadmap, strategy or OKR set | `roadmap-and-okrs` |
 
-Not every surface needs all twenty. A static content page does not need `forms-and-input`. State which domains you covered and which you did not: implied completeness is the most common dishonesty in a review.
+Not every surface needs all twenty-two. A static content page does not need `forms-and-input`. State which domains you covered and which you did not: implied completeness is the most common dishonesty in a review.
 
 For the details reviews usually miss (first-use versus empty, stale data, focus after delete, partial bulk results, locale formats, ending states), run the relevant groups in [small-checks.md](small-checks.md).
 
@@ -117,6 +119,12 @@ Nine domains reviewing one surface produce overlapping findings. Merge before yo
 The verdict is mechanical from the severity list. It is not a judgement about overall quality and should not be softened because the work is good in other respects: a single Critical blocks a surface that is otherwise excellent, and saying so plainly is what makes the ladder worth having.
 
 Include what works. A review with no positives reads as an attack on whoever built it, and the team needs to know what not to break in the fix.
+
+## Check for overdesign, and respect the system
+
+- **Overdesign pass.** After the domain checks, count competing focal points, accent colors, stacked shadows and type treatments. Give a verdict (clean, borderline or overdesigned) and name the one to three techniques that are overused. `generic-ai-tells.md` lists the common ones.
+- **When a design system is in play,** do not re-audit its palette, type scale or spacing scale. Review how it is applied: custom color pairs, focus order, labels, alt text. Accessibility narrows to the application of the system but is never dropped. Say what was skipped and why.
+- **Open the report with the lenses run,** and the ones that were available but not run.
 
 ## Evidence bar
 

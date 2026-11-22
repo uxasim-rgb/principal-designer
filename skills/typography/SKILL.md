@@ -141,6 +141,10 @@ Two more details that separate finished type from default type:
 - **Thin weights need size.** Weights 100 to 300 only at 28px and above; below 18px use 400 or heavier. Thin strokes at small sizes break up on ordinary screens and fail contrast in practice even when the color passes.
 - **Trim the space above and below the text** where it must sit optically centered, such as buttons and badges: `text-box: trim-both cap alphabetic`. Support is partial, so treat it as an enhancement and check that the fallback still looks centered.
 
+## Use at most three levers per level
+
+Hierarchy comes from size, weight, color, case and style. Use no more than three of them to separate one level from the next, and never stack all of them on one heading. Use one emphasis method at a time, italic or bold, not both.
+
 ## Evidence bar
 
 Measure, size and contrast are measurable. Report the number: "measure runs to 118 characters at 1440px" is a finding; "lines feel long" is not.

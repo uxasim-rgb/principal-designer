@@ -112,6 +112,17 @@ The five parts:
 
 The last line does more work than the rest combined. An explicit non-goal is the only thing that reliably stops scope drift, because it gives everyone a shared sentence to point at when the fourth adjacent idea arrives.
 
+## Reject problems in disguise, and test the riskiest assumption
+
+- **Four disguises to reject by name:** a solution ("users need better search"), a vague complaint ("the UX is bad"), a business goal ("grow revenue") and a symptom ("churn is up"). Translate each down to the user problem underneath.
+- **Speaker test:** could the person who has the problem plausibly say this sentence? If only the company would say it, keep digging.
+- **Clarity test:** design, engineering and leadership can each say who is affected, why it matters and what is wrong without asking the author.
+- **Name the metric that shows the gap and its current value** in the statement; the target is set later in `success-metrics`, once the baseline is known.
+- **Five assumption types:** value, usability, feasibility, viability and ethics (could this cause harm, and to whom?).
+- **Write the riskiest one as a hypothesis:** we believe [change] for [people] will result in [outcome]; we will know when [metric] moves by [amount]. Set pass and fail before the test.
+- **Match the test to the stage:** interviews and paper prototypes for the problem; clickable prototypes, a painted door (a button or page that measures interest before the feature exists), a concierge or Wizard of Oz test for the solution; a beta or A/B test for viability. A painted door shows interest only, never satisfaction. A test scheduled after the build is a formality, not a test.
+- **A disproven assumption must change a decision,** and the change is written down.
+
 ## Evidence bar
 
 Mark every claim in the statement as observed, inferred or assumed. A problem statement where all three are written flat reads as equally certain, and the assumed parts are where the project will fail.

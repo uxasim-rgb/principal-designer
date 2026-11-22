@@ -121,6 +121,16 @@ For anything on the web, the route is the most durable expression of the archite
 
 `design-engineering` owns the implementation; the structure is decided here.
 
+## Choose the scheme and structure before the labels
+
+- **Exact schemes** (A to Z, by date, by place) work only when people already know the item's name. **Browsing needs topic, task or audience schemes.** Mixing schemes is fine on a home page and confusing deeper down.
+- **Structure follows the content:** a hierarchy for top-down browsing; a database with facets for large sets of similar items; a sequence for step-by-step processes; flat for small sites. Cross-links supplement a structure, never replace it.
+- **Check the label system as a set:** one syntax (do not mix verbs, nouns and questions); one level of granularity ("Electronics" does not sit beside "Smartphones"); complete sets (a "Men" and "Kids" with no "Women" makes people distrust the rest); no empty labels such as "Explore", "Discover" or "More".
+- **Sweep every way people seek:** a known item, exploring, browsing, finding something again (recently viewed, history), and not knowing what they need, which calls for plain labels ("Tax forms", not "Resources").
+- **Audit from the side door.** Arrive on a deep page from a search result: the page must say where you are, reach the main areas, and offer siblings or the parent.
+- **Growth test:** where would the next 50 items go? A structure that already strains fails.
+- **Cheap evidence for labels:** search log analysis and free listing, before or alongside card sorts.
+
 ## Evidence bar
 
 A structure is a hypothesis. Do not ship a restructure without a tree test against the old structure: "it feels more logical" is the opinion the previous structure was also built on.

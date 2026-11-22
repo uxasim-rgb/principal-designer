@@ -105,6 +105,16 @@ An unfindable document is one you will write again.
 
 `design-ops` owns the repository's place in the team's operating rhythm.
 
+## Record decisions so they can be judged fairly later
+
+- **Judge the reasoning, not the result.** A good decision can turn out badly and a careless one can get lucky; the second is the dangerous case, because it teaches the wrong habit. Review decisions against what was known at the time.
+- **Match the effort to how costly a reversal would be.** A committee on an easily reversed call is waste; a casual one-way decision is a finding.
+- **Write confidence as a probability** ("65% that this lifts completion by more than 5%"), not a verdict. For reversible calls, about 70% confidence is enough to act; name the cost of waiting.
+- **Add to the decision record:** the confidence, the criteria, the alternatives considered, all written before the outcome, and a booked review date next to "Revisit if".
+- **For high-stakes bets, run a pre-mortem:** a year from now this failed badly; what happened? For sunk costs, ask: starting from zero today, would we still choose this?
+- **Name the bias and its countermeasure:** confirmation (look for disconfirming data), anchoring, framing (restate the choice as a gain and as a loss), false consensus (use real user data), hindsight (compare with the record written before).
+- **Do not prescribe pre-mortems or journals** for everyday reversible calls.
+
 ## Evidence bar
 
 Every factual claim carries its source. "Users find this confusing" needs the study, the count and the date. Without it, the sentence is an opinion that will be cited as research.

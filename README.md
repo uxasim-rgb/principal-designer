@@ -14,6 +14,7 @@ One folder. Forty-eight skills and two agents. Nothing to remember except where 
 | --- | --- |
 | UX researcher | `research-planning`, `user-interviews`, `usability-testing`, `research-synthesis` |
 | Product designer | `problem-framing`, `prioritization`, `success-metrics`, `design-docs` |
+| Product manager or founder | `problem-framing`, `product-spec`, `roadmap-and-okrs`, `go-to-market` |
 | UX designer | `information-architecture`, `user-flows`, `forms-and-input`, `content-design` |
 | UI designer | `layout-and-composition`, `typography`, `color-and-theming`, `components-and-states` |
 | UX/UI designer | `field-guide`: it spans both |
@@ -53,6 +54,9 @@ Not sure? Run `field-guide`. It asks four questions and routes you.
 **Practice**: the work around the work
 `design-docs` · `stakeholder-communication` · `design-ops` · `case-studies`
 
+**Product**: decide direction and write it down for the team
+`product-spec` · `roadmap-and-okrs` · `go-to-market`
+
 **Surfaces** - the product types with rules of their own
 `ai-and-agents` · `data-visualization` · `marketing-pages` · `native-platforms`
 
@@ -84,7 +88,7 @@ Two agents sit on top of the skills. `principal-designer` works like the most se
 
 ## Testable, not just written
 
-A 48-skill collection fails quietly. The risk is not that a skill never fires: it is that two compete and the wrong one wins, and nobody notices because the answer that came back was plausible.
+A 51-skill collection fails quietly. The risk is not that a skill never fires: it is that two compete and the wrong one wins, and nobody notices because the answer that came back was plausible.
 
 So the triggering is measurable:
 
@@ -92,7 +96,7 @@ So the triggering is measurable:
 claude plugin eval .
 ```
 
-59 cases run with the plugin loaded and again without it, reporting what the plugin actually contributed. 48 check that each skill fires on natural phrasing. 8 check that neighbouring skills do not steal each other's requests: that "why do users keep exporting to spreadsheets" reaches `user-interviews` and not `usability-testing`, and "is #767676 on white good enough" reaches `accessibility` and not `color-and-theming`. 3 check that unrelated requests invoke nothing at all.
+62 cases run with the plugin loaded and again without it, reporting what the plugin actually contributed. 51 check that each skill fires on natural phrasing. 8 check that neighbouring skills do not steal each other's requests: that "why do users keep exporting to spreadsheets" reaches `user-interviews` and not `usability-testing`, and "is #767676 on white good enough" reaches `accessibility` and not `color-and-theming`. 3 check that unrelated requests invoke nothing at all.
 
 **Status: written and statically validated, not yet executed.** The frontmatter parses, the grader regexes were checked against real Skill-call payloads in both bare and namespaced form, every skill has a case, and no prompt names its own skill. It has not been run against live models. Expect some trigger failures on a first run: that is what the suite is for, and the fix is nearly always a skill's `when_to_use` rather than its body.
 
@@ -123,13 +127,13 @@ principal-designer/
 │   ├── plugin.json          # the plugin manifest: must live here, not at the root
 │   └── marketplace.json
 ├── agents/                  # principal-designer and fresh-eyes subagents
-├── skills/                  # 48 skills, one directory each
+├── skills/                  # 51 skills, one directory each
 │   └── <skill-name>/
 │       ├── SKILL.md         # the skill
 │       ├── agents/
 │       │   └── openai.yaml  # Codex display name + invocation policy
 │       └── *.md             # reference files, where depth exceeds a principle
-├── evals/                   # 59 cases: 48 trigger, 8 routing, 3 negative
+├── evals/                   # 62 cases: 51 trigger, 8 routing, 3 negative
 │   ├── <skill-name>/
 │   │   ├── prompt.md
 │   │   └── graders/
@@ -183,6 +187,8 @@ The skills are the institution. The conversations are disposable.
 ## Acknowledgements
 
 The architecture here, domain skills with an orchestrator, reference files beside each `SKILL.md`, and a rule-ownership table so each rule has exactly one home, follows the pattern set by [jakubkrehel/skills](https://github.com/jakubkrehel/skills). The content, the band structure and the scope are my own, and this collection covers research, strategy and practice that his does not, but the shape is his and it is a good shape.
+
+Many of the per-component rules, screen recipes and the Product band were adapted from [Uxcel Lab product-skills](https://github.com/Uxcel-Lab/product-skills) (MIT), rewritten and corrected against current standards where the two disagreed. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 Standards cited throughout: [WCAG 2.2](https://www.w3.org/TR/WCAG22/), the [ARIA Authoring Practices Guide](https://www.w3.org/WAI/ARIA/apg/), and the published norms for SUS, UMUX-Lite and SEQ.
 

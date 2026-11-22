@@ -20,6 +20,7 @@ The governing idea: a component is its state set, not its default appearance. Th
 | Something broke with real data | **Stress the content** below |
 | Deciding which states to design | **The state set** below: run it as a checklist |
 | Loading feels wrong | **Match the waiting pattern to the wait** below |
+| Rules for a specific component (buttons, cards, menus, modals, navigation, toasts, progress trackers, search, selection controls, tables, tooltips) | [component-guides.md](component-guides.md) |
 | Variants are multiplying | `design-systems`: it owns the API |
 | The words in a state | `content-design` |
 | The transition between states | `motion-and-interaction` |
@@ -85,17 +86,17 @@ Where a control is disabled during an in-flight action, that is a loading state,
 
 | Duration | Pattern |
 | --- | --- |
-| Under ~100ms | Nothing. A spinner that flashes is worse than no spinner |
-| 100ms to 1s | In-place indicator on the control that was pressed |
-| 1s to 5s | Skeleton matching the incoming layout, or a progress indicator |
-| Over 5s | Progress with a sense of stage, and a way to cancel or leave |
+| Under about 300ms | Nothing beyond the pressed state. A spinner that flashes is worse than no spinner |
+| 300ms to 1s | In-place indicator on the control that was pressed |
+| 1s to 10s | Skeleton matching the incoming layout, or a progress indicator |
+| Over 10s | Determinate progress with a sense of stage, and a way to cancel or leave |
 | Unknown length | Indeterminate indicator. Never a fake progress bar |
 
 Skeletons should match the shape of what arrives, so the layout does not jump. A skeleton that differs from the loaded content causes a reflow, which is worse than a spinner.
 
 Reserve the space. The most common loading defect is content shifting as it arrives, and it is caused by not sizing the container until the data lands.
 
-Add a small delay before showing a loading indicator (around 200 to 300ms) so fast responses never flash one.
+Wait about 300ms before showing a loading indicator so fast responses never flash one. This one ladder is shared by `motion-and-interaction` and every component guide.
 
 ## Stress the content
 
@@ -142,7 +143,7 @@ Where a component has been stressed, say with what. "Tested with 500 rows and a 
 | A tapped item stays highlighted | `:hover` latched on touch | `@media (hover: hover)` |
 | A disabled button with no explanation | The user cannot deduce why | Enable and explain, or show the reason |
 | Layout jumps as content loads | Space not reserved | Size the container; match the skeleton |
-| A spinner flashes on fast responses | No delay threshold | 200 to 300ms before showing |
+| A spinner flashes on fast responses | No delay threshold | About 300ms before showing |
 | A progress bar sits at 90% | Fake progress | Indeterminate indicator |
 | Tested with three items | The realistic maximum was never tried | Stress with zero, one, many, longest |
 | Four boolean props | Sixteen untested combinations | Compose instead |

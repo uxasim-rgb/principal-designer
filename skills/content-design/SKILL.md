@@ -121,6 +121,23 @@ The reliably forgotten ones: loading (what is happening), partial success (what 
 
 Write the unhappy copy at the same time as the happy copy. Copy written later, under deadline, is where "Something went wrong" comes from.
 
+## Match tone to the moment, not only the brand
+
+| Moment | Tone | Rule |
+| --- | --- | --- |
+| Payment, security, data loss | Confident and plain | No hedging ("maybe", "try to") |
+| Light errors, empty inboxes | Playful is allowed | Only when nothing is at stake, never at the cost of clarity |
+| Effort or achievement | Encouraging | Do not cheer routine actions |
+| Permission and data requests | Direct, active | Say what is collected and why |
+| Regulated or professional | Formal | Still plain words |
+| Dense UI and mobile labels | Terse | Keep the context that is needed |
+
+A joke on a payment error is a finding. Lead an error with the action that fixes it rather than the failure.
+
+**Links:** say when a link opens a new tab, give file links their type and size ("Annual report (PDF, 2.5 MB)"), and never use a raw address as link text. These are good practice, not WCAG failures.
+
+**Copy review procedure:** inventory every string first, including the hidden ones (errors, empty states, tooltips, confirmations, notifications); check consistency across the whole flow, not screen by screen; report each finding as current text and rewrite, with a list of inconsistent terms and the top three rewrites.
+
 ## Evidence bar
 
 Label decisions come from user vocabulary where research exists. Where it does not, say the label is a hypothesis and name the cheapest way to check it: a tree test for navigation labels, a five-person task for action labels.

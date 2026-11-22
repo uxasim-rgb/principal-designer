@@ -62,8 +62,9 @@ Enter from the edge they sit on, 200ms. Stay at least 5 seconds, longer for long
 | Wait | Show |
 | --- | --- |
 | Under about 300ms | Nothing. A flash of spinner is worse than a short pause |
-| 300ms to a few seconds | A spinner or skeleton, shown after the 300ms delay |
-| Longer, with known progress | A determinate progress bar |
+| 300ms to 1s | An indicator on the pressed control, shown after the 300ms delay |
+| 1s to 10s | A skeleton or progress indicator |
+| Over 10s, or known progress | A determinate progress bar, with a way to cancel or leave |
 
 Skeleton shimmer runs about 1.5s per sweep, linear, and stops under reduced motion. `components-and-states` owns which loading pattern fits.
 

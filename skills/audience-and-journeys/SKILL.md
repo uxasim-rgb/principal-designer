@@ -133,6 +133,13 @@ Draw the **lines of interaction and visibility** explicitly. Most service failur
 
 A blueprint is the right tool when the answer to "why is this slow" is "it goes to a person on Tuesdays". No interface change fixes that, and a journey map alone will keep suggesting one.
 
+## Placeholder personas and AI personas
+
+- **A proto-persona is allowed** when no research exists, labeled as an assumption on its face, with a list of what research would replace it. It is never presented as validated.
+- **AI may cluster and draft from research the team collected.** It may not invent a persona from a prompt: the result repeats stereotypes and drops the edge cases that matter.
+- **One primary persona per product area.** Decisions default to it; secondary personas are accommodated and never override it.
+- **Scenario check:** write one short scenario per persona chasing a real goal. If the team finds it false, the persona is not credible yet.
+
 ## Evidence bar
 
 Every stage, pain point and persona attribute carries its source. A journey map is the artifact most likely to be built in a workshop from collective memory and then treated as research for years afterwards.
