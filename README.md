@@ -186,9 +186,6 @@ The skills are the institution. The conversations are disposable.
 
 ## Acknowledgements
 
-The architecture here, domain skills with an orchestrator, reference files beside each `SKILL.md`, and a rule-ownership table so each rule has exactly one home, follows the pattern set by [jakubkrehel/skills](https://github.com/jakubkrehel/skills). The content, the band structure and the scope are my own, and this collection covers research, strategy and practice that his does not, but the shape is his and it is a good shape.
-
-Many of the per-component rules, screen recipes and the Product band were adapted from [Uxcel Lab product-skills](https://github.com/Uxcel-Lab/product-skills) (MIT), rewritten and corrected against current standards where the two disagreed. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 Standards cited throughout: [WCAG 2.2](https://www.w3.org/TR/WCAG22/), the [ARIA Authoring Practices Guide](https://www.w3.org/WAI/ARIA/apg/), and the published norms for SUS, UMUX-Lite and SEQ.
 
